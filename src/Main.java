@@ -3,10 +3,14 @@ import java.util.ArrayList;
 
 public class Main {
     public static void main(String[] args) throws IOException {
-        Utils utils = new Utils();
+        new Utils();
 
         //find the text file first
-        Utils.Print(Utils.fileFinder());
+        String line = Utils.fileFinder();
+        //replace the spaces with empty blanks
+        line = line.replace(" ", "");
+        //print it out
+        Utils.Print(line);
 
     }
 }
